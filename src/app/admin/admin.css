@@ -49,6 +49,8 @@ fieldset.stack { border: 1px solid var(--line); border-radius: 10px; padding: 14
 .btn-small { padding: 6px 12px; font-size: 14px; }
 .btn-small.ghost { background: #fff; color: var(--ink); border-color: #bbb; }
 .btn-small.danger, .icon-btn.danger { background: #fff; color: var(--danger); border-color: var(--danger); }
+.admin a.btn, .admin a.btn-small { color: #fff; }
+.admin a.btn-small.ghost { color: var(--ink); }
 .btn:disabled, .btn-small:disabled { opacity: .45; cursor: default; }
 
 .notice { padding: 11px 14px; border-radius: 8px; border: 1px solid var(--line); background: #fff; margin: 0 0 16px; }
