@@ -1,3 +1,10 @@
-assets.zip
-assets/images.squarespace-cdn.com.zip
-kolbyschnelli-site-backup/
+node_modules/
+.next/
+out/
+.env
+.env.*
+!.env.example
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store

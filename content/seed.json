@@ -1,0 +1,504 @@
+{
+ "settings": {
+  "site_title": "Kolby Schnelli",
+  "seo_description": "Kolby Schnelli is a photographer specializing in portraiture, product and travel photography.",
+  "instagram_url": "https://www.instagram.com/kolbyster/",
+  "contact_email": "",
+  "contact_phone": "",
+  "contact_location": "",
+  "footer_text": "",
+  "og_image_url": "/seed/ingram-clean.jpg",
+  "about_title": "Kolby Schnelli",
+  "about_body": "Kolby Schnelli began his journey with photography 12 years ago while studying film and cinematography in college. One evening, after completing a grueling, six-week film project, he picked up a camera with a stock lens and stepped outside into the dusk. With each subtle click of the shutter, Kolby discovered his love for photography and the joy of capturing an entire story – even a lifetime – in a single frame. He hasn’t put the camera down since.\n\nKolby’s early career began in the music industry when he was hired to photograph one of the largest musical events in the United States, the infamous Warped Tour. This once-in-a-lifetime experience allowed him to hone his technical skills and creative vision while gaining the ability to focus the lens on a single subject in a sea of movement, action, and chaos.\n\nTouring the country with world-renowned musicians kindled his second passion – his love for travel and adventure. Kolby is a true explorer – he has photographed subjects and landscapes across the globe including Russia, China, SE Asia, London, Germany, Belgium, and Italy -- to name a few. His US photography tours have taken him ocean to ocean; from the granite monoliths in Yosemite Valley to the low, dust-red desert of Mesa, Arizona –- and everywhere in between.\n\nSome of Kolby’s favorite experiences throughout his career include walking the Great Wall of China, sharing a stage with Joan Jett and McHammer, drinking with Russian bodyguards in the Red Square, traveling from Moscow to Siberia and every village in between, accidentally getting detained in Beijing, recording music and praying with DMX, and photographing historical archeological sites in Paisley Caves.\n\nThese experiences, along with his outstanding technical skills, have transformed Kolby from an imaginative youth with an inquisitive eye, into the highly accomplished, award-winning photographer he is today.\n\nYou can find Kolby’s photographs featured in Rolling Stone, Billboard Magazine, Maxim, Alternative Press, Parade Magazine, New York Post and many other publications. His employers include the University of Oregon, American Music Group, Pure Volume, and Sony.\n\nKolby specializes in editorial, portrait, and corporate photography. For commercial bookings and inquiries please contact Kolby directly.",
+  "about_image_url": "/seed/polaroid-2.jpg",
+  "about_image_width": "1370",
+  "about_image_height": "1600",
+  "publications_title": "Publications",
+  "publications_image_url": "/seed/logo-page-website-alt.jpg",
+  "publications_image_width": "1600",
+  "publications_image_height": "188",
+  "contact_title": "Contact",
+  "contact_intro": "For commercial bookings and inquiries, send a message below and Kolby will get back to you.",
+  "contact_success": "Thank you! Your message has been sent. Kolby will reply by email soon."
+ },
+ "galleries": [
+  {
+   "slug": "home",
+   "title": "Portfolio",
+   "description": "",
+   "is_home": true,
+   "show_in_nav": false,
+   "photos": [
+    {
+     "url": "/seed/ingram-clean.jpg",
+     "width": 2200,
+     "height": 1611,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/21651f42-3139-4661-aa2c-8a124b68da1c.jpg",
+     "width": 758,
+     "height": 1136,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/epic-view.jpg",
+     "width": 1466,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/efef2942-349b-48d3-b38a-a9444a4b2fac-651-0000001091442ebe.jpg",
+     "width": 1464,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/liz-hill-edit.jpg",
+     "width": 2200,
+     "height": 1466,
+     "alt": "Female Artist Portrait",
+     "caption": ""
+    },
+    {
+     "url": "/seed/lifeguard-tower-4.jpg",
+     "width": 1466,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/c248202d-fea5-424f-82f1-13d8018b49f8.jpg",
+     "width": 1466,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/corona-del-mar-2.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/dmx-ny-post-3.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/x-90.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "Male Model Portrait",
+     "caption": ""
+    },
+    {
+     "url": "/seed/b17440bc-ea7e-482d-848e-f2ee30301343-5245-000000b408525029.jpg",
+     "width": 1838,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/andorra-2-edit.jpg",
+     "width": 1688,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/night-beach-3.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/phangs-3.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/rye.jpg",
+     "width": 1767,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/coffee-soap-4.jpg",
+     "width": 2200,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/beach-3.jpg",
+     "width": 2200,
+     "height": 1466,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/worcester-mass-38.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/39ac1f39-4080-44ef-9f33-605957123d7a.jpg",
+     "width": 1670,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/mg-25.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/bb959438-d01f-4620-a33e-d572737e395a.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/huntington-3.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/pepper-boxing-19.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/1027d290-78cc-470a-abe4-c30d8a243e1f.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/coca-cola.jpg",
+     "width": 1476,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/bush-portrait.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/huntington-2.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/first-108.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-8326.jpg",
+     "width": 1365,
+     "height": 2048,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/joshua-tree-landscapes-13.jpg",
+     "width": 1466,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-4228.jpg",
+     "width": 2200,
+     "height": 1456,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/aaron-kristen-wedding-428.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-8327.jpg",
+     "width": 1364,
+     "height": 2048,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-4632.jpg",
+     "width": 2200,
+     "height": 1461,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/x-87.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/huntington-beach-2.jpg",
+     "width": 2200,
+     "height": 1466,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/the-button.jpg",
+     "width": 1760,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/bmt-portraits-9.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/blb-white-bar.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/oregon-coast-landscapes.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/2db3236b-b05b-4bc3-87b4-e330b6b978e0.jpg",
+     "width": 2063,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/night-beach-2.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/6027831427-c03bca8c9e-o.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/amanda.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-4773.jpg",
+     "width": 2200,
+     "height": 1650,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-7811.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-7929.jpg",
+     "width": 2200,
+     "height": 1602,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/kaitlin-hair-edit.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/lebanon-expo.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/matt-cinematic.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/wage-war-35.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/mg-front.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/nightlife.jpg",
+     "width": 2200,
+     "height": 1466,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/oregon-coast-landscapes-6.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/camera-balance-life.jpg",
+     "width": 1541,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/corona-del-mar.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/syracuse-ny-31.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/the-butte.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/14275886345-5972cd6ab3-o.jpg",
+     "width": 1000,
+     "height": 667,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/x-76.jpg",
+     "width": 1467,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/luguna-hills-12.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/caley-stoop-sittin.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/birmingham-bts-25.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/827c0b54-0153-4b76-8247-506b417a2d79-8bc3b920-3902-49cc-b5b2.jpg",
+     "width": 1466,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/394e8b26-e39d-414e-a36d-53af51bcb3c2.jpg",
+     "width": 1466,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/img-7716.jpg",
+     "width": 2200,
+     "height": 2200,
+     "alt": "",
+     "caption": ""
+    },
+    {
+     "url": "/seed/inlet-surf-19.jpg",
+     "width": 2200,
+     "height": 1467,
+     "alt": "",
+     "caption": ""
+    }
+   ]
+  }
+ ]
+}
