@@ -33,6 +33,12 @@ img { max-width: 100%; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; }
 .site-nav a { text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { border-bottom-color: #000; }
+.nav-menu { position: relative; }
+.nav-menu-btn { font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 0 0 2px; cursor: pointer; }
+.nav-menu-btn:hover, .nav-menu-btn[aria-expanded="true"], .nav-menu-btn[aria-current="page"] { border-bottom-color: #000; }
+.nav-menu-list { position: absolute; top: calc(100% + 10px); left: -14px; min-width: 190px; background: #fff; border: 1px solid #e5e5e5; box-shadow: 0 8px 24px rgba(0,0,0,.08); padding: 8px 0; z-index: 50; display: flex; flex-direction: column; }
+.nav-menu-list a { padding: 8px 16px; border-bottom: 0; white-space: nowrap; }
+.nav-menu-list a:hover, .nav-menu-list a[aria-current="page"] { background: #f4f4f4; border-bottom: 0; }
 .site-social { margin-left: auto; display: flex; }
 .site-social a { display: inline-flex; padding: 4px; }
 .site-main { padding: 0 var(--pad) 60px; }
