@@ -9,6 +9,7 @@ import {
   type PhotoRow,
 } from "@/app/admin/actions";
 import { uploadImage } from "@/lib/upload-client";
+import { notifySaved } from "@/lib/admin-events";
 
 interface UploadItem {
   key: string;
@@ -58,6 +59,7 @@ function Card({
       saved.current = next;
       onChange({ ...photo, ...next });
       setState("saved");
+      notifySaved();
     } catch {
       setPublished(saved.current.published);
       setState("error");
@@ -158,6 +160,7 @@ export default function PhotoManager({
     startTransition(async () => {
       try {
         await reorderPhotos(galleryId, next.map((p) => p.id));
+        notifySaved();
       } catch {
         setError("Couldn't save the new order. Refresh and try again.");
       }
@@ -177,6 +180,7 @@ export default function PhotoManager({
     startTransition(async () => {
       try {
         await deletePhoto(id);
+        notifySaved();
       } catch {
         setError("Couldn't delete that photo. Refresh and try again.");
       }
@@ -208,6 +212,7 @@ export default function PhotoManager({
         });
         const [row] = await addPhotos(galleryId, [res]);
         setPhotos((cur) => [row, ...cur]);
+        notifySaved();
         patch(item.key, { state: "done", pct: 100 });
       } catch (err) {
         patch(item.key, { state: "error", error: (err as Error).message });
